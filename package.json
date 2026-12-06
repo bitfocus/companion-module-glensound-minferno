@@ -13,7 +13,7 @@
 	"dependencies": {
 		"@companion-module/base": "~1.15.1",
 		"object-path": "^0.11.8",
-		"ws": "^8.21.0"
+		"ws": "^8.23.0"
 	},
 	"devDependencies": {
 		"@companion-module/tools": "^2.9.1"
